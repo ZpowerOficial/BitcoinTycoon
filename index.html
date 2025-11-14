@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitcoin Tycoon</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Bitcoin Tycoon</h1>
+        <p>Bitcoins: <span id="bitcoin-count">0</span></p>
+        <button id="click-btn">Mine Bitcoin</button>
+        <div class="upgrades">
+            <h2>Upgrades</h2>
+            <div id="upgrade-container">
+                <button id="click-upgrade-btn">Upgrade Click Power (Cost: 10)</button>
+                <button id="auto-miner-btn">Buy Auto Miner (Cost: 25)</button>
+            </div>
+        </div>
+        <div class="prestige">
+            <h2>Prestige</h2>
+            <p>Prestige Points: <span id="prestige-points">0</span></p>
+            <button id="prestige-btn">Prestige (Cost: 1,000,000 Bitcoins)</button>
+        </div>
+        <div class="achievements">
+            <h2>Achievements</h2>
+            <ul id="achievements-list"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

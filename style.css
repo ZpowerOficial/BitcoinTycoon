@@ -1,0 +1,107 @@
+:root {
+    --background-dark: #1a1a1a;
+    --primary-text: #ffffff;
+    --container-bg: #2b2b2b;
+    --accent-orange: #f7931a;
+    --accent-orange-hover: #e6830a;
+    --accent-green: #4CAF50;
+    --accent-green-hover: #45a049;
+    --shadow-light: rgba(255, 255, 255, 0.1);
+    --shadow-dark: rgba(0, 0, 0, 0.5);
+    --font-family: 'Poppins', sans-serif;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--background-dark);
+    color: var(--primary-text);
+    text-align: center;
+    padding: 2em;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 700px;
+    margin: 2em auto;
+    background: var(--container-bg);
+    padding: 2.5em;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px var(--shadow-dark);
+    border: 1px solid var(--shadow-light);
+}
+
+h1 {
+    color: var(--accent-orange);
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 0.5em;
+}
+
+#bitcoin-count {
+    font-size: 2.5em;
+    font-weight: 600;
+    color: var(--primary-text);
+    margin-bottom: 1em;
+    transition: color 0.3s ease;
+}
+
+button {
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    font-family: var(--font-family);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    margin: 0.5em;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px var(--shadow-dark);
+}
+
+button:active {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px var(--shadow-dark);
+}
+
+#click-btn {
+    background-color: var(--accent-orange);
+}
+
+#click-btn:hover {
+    background-color: var(--accent-orange-hover);
+}
+
+.upgrades, .prestige, .achievements {
+    margin-top: 2.5em;
+    padding-top: 1.5em;
+    border-top: 1px solid var(--shadow-light);
+}
+
+.upgrades h2, .prestige h2, .achievements h2 {
+    color: var(--primary-text);
+    margin-bottom: 1em;
+}
+
+#click-upgrade-btn, #auto-miner-btn {
+    background-color: var(--accent-green);
+}
+
+#click-upgrade-btn:hover, #auto-miner-btn:hover {
+    background-color: var(--accent-green-hover);
+}
+
+/* Animation for numbers changing */
+.flash {
+    animation: flash-animation 0.5s ease;
+}
+
+@keyframes flash-animation {
+    0% { color: var(--accent-orange); text-shadow: 0 0 10px var(--accent-orange); }
+    100% { color: var(--primary-text); text-shadow: none; }
+}
